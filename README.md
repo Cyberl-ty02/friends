@@ -56,11 +56,17 @@ Issue Form 收集的是申请资料，不是可直接合并的 YAML。RSS 和对
 
 ## License
 
+[![License: LicenseRef-MITNC-1.0 (source-available)](https://img.shields.io/badge/license-LicenseRef--MITNC--1.0-blue.svg)](LICENSE)
+
 Original documentation and issue templates authored by Cyberl-ty02 in
-`README.md` and `.github/` are available under the [MIT Non-Commercial License
-1.1 (MITNC-1.1)](LICENSE). Use `LicenseRef-MITNC-1.1` where a custom SPDX
-identifier is required.
+`README.md` and `.github/` are available under the [MIT + NO CLAUDE License
+(MITNC-1.0)](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE) published by The Shop. This is a source-available
+custom license, not OSI-approved open source. Commercial use is permitted for
+every party other than the Excluded Parties defined by the license. Use the
+custom SPDX identifier `LicenseRef-MITNC-1.0` where one is required.
 
 Files under `images/`, all friend-site names, descriptions, and links in
 `linklist.yml`, trademarks, and other third-party or submitted content remain
-under their respective rights and are excluded from this license.
+under their respective rights and are excluded from this license. Versions
+before this notice had no repository-wide license declared; this notice applies
+only to subsequent versions of the covered original files.
