@@ -53,3 +53,14 @@ Issue Form 收集的是申请资料，不是可直接合并的 YAML。RSS 和对
 熟悉 Git 的申请者仍可 Fork 本仓库并提交 Pull Request，但必须遵循相同的人工审核、数据格式和图片规则，不能绕过审核流程。
 
 本仓库最初的友链维护方式参考了 [Candinya](https://github.com/Candinya) 及 [Kratos : Rebirth 实例列表](https://awesome.krt.moe/show-my-site/)，在此致谢。
+
+## License
+
+Original documentation and issue templates authored by Cyberl-ty02 in
+`README.md` and `.github/` are available under the [MIT Non-Commercial License
+1.1 (MITNC-1.1)](LICENSE). Use `LicenseRef-MITNC-1.1` where a custom SPDX
+identifier is required.
+
+Files under `images/`, all friend-site names, descriptions, and links in
+`linklist.yml`, trademarks, and other third-party or submitted content remain
+under their respective rights and are excluded from this license.
